@@ -43,6 +43,7 @@ header{width:100%;max-width:880px;display:flex;justify-content:space-between;ali
 .modes button.on{background:var(--accent);color:var(--bg1);font-weight:500}
 .modes button:not(.on):hover{color:var(--fg)}
 
+@media (max-height:700px){.app{padding-top:12px;padding-bottom:12px}.modes{margin-top:12px}main{gap:12px}.more{display:none}}
 main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:20px;width:100%}
 .dial{position:relative;width:min(76vw,52vh,calc(360px * var(--dscale)));aspect-ratio:1;touch-action:none;transition:width .3s}
 .dial.idle{cursor:grab}.dial.drag{cursor:grabbing}
@@ -88,7 +89,7 @@ main{flex:1;display:flex;flex-direction:column;align-items:center;justify-conten
 .play svg{width:28px;height:28px}
 .play:hover{transform:scale(1.05)}
 
-.dock{display:flex;gap:6px;padding:7px;border-radius:20px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(14px)}
+.dock{position:sticky;bottom:12px;z-index:5;display:flex;gap:6px;padding:7px;border-radius:20px;background:var(--card);border:1px solid var(--line);backdrop-filter:blur(14px)}
 .dock button{display:flex;align-items:center;gap:8px;border:0;background:none;color:var(--muted);font-size:14px;padding:9px 13px;border-radius:14px;cursor:pointer;transition:.2s}
 .dock button:hover,.dock button.on{color:var(--fg);background:var(--card)}
 .dock svg{width:18px;height:18px}
