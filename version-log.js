@@ -4,6 +4,15 @@ window.USEFUL_VERSION_LOG = {
   "app": "Stilldusk",
   "entries": [
     {
+      "version": "1.1",
+      "date": "2026-12-04",
+      "notes": [
+        "An illustrated guide on the page: how it works, tips and common questions",
+        "Dock buttons work on short screens",
+        "Clearer focus outline on the task box"
+      ]
+    },
+    {
       "version": "1.0",
       "date": "2026-11-17",
       "notes": [
