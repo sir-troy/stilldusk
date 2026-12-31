@@ -4,7 +4,7 @@ A calm focus timer for deep work.
 
 **Live:** https://stilldusk.useful-indeed.com
 
-Stilldusk is a quiet, dusk-coloured focus timer. It follows the familiar rhythm of focus sessions and short and long breaks, with soft soundscapes, calming atmospheres, different clock faces and a Zen mode that hides everything but the time. It's designed to help you start, stay and finish — without noise.
+Stilldusk is a quiet, dusk-coloured focus timer. It follows the familiar rhythm of focus sessions and short and long breaks, with soft soundscapes, calming atmospheres, different clock faces and a Zen mode that hides everything but the time. It's designed to help you start, stay and finish — without noise. It also keeps a list for tonight and shows your focus of the last seven days and 20 weeks.
 
 ## How to use
 
@@ -15,7 +15,7 @@ Stilldusk is a quiet, dusk-coloured focus timer. It follows the familiar rhythm 
 
 ## Privacy
 
-Everything runs in your browser. Your settings (sounds, theme, clock face, rhythm) and today's session count are saved in your browser's local storage. They never leave your device.
+Everything runs in your browser. Your settings (sounds, theme, clock face, rhythm), your task list and your finished sessions are saved in your browser's local storage. They never leave your device.
 
 Part of [useful-indeed](https://useful-indeed.com) — a growing shelf of small, free web tools.
 

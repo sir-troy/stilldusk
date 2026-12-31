@@ -4,6 +4,15 @@ window.USEFUL_VERSION_LOG = {
   "app": "Stilldusk",
   "entries": [
     {
+      "version": "1.2",
+      "date": "2026-12-31",
+      "notes": [
+        "Tonight's list: tasks with a number of sessions",
+        "Your last seven days and 20 weeks",
+        "Download the log for Excel"
+      ]
+    },
+    {
       "version": "1.1",
       "date": "2026-12-04",
       "notes": [
